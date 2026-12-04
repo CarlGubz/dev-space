@@ -80,7 +80,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          {certifications.length > 0 && (
+          {/* {certifications.length > 0 && (
             <ul className="certs">
               {certifications.map((c) => (
                 <li key={c.name}>
@@ -88,7 +88,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-          )}
+          )} */}
         </section>
 
         <section id="contact" className="section section--contact" aria-labelledby="contact-h">

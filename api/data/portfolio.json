@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "name": "Carl",
+    "handle": "CarlGubz",
+    "role": "Full Stack AI Engineer",
+    "location": "Philippines (UTC+8)",
+    "summary": "I build AI systems that ship as real products: retrieval pipelines, fine-tuned models and agents, wired into full-stack web apps with Python, TypeScript and PostgreSQL on Azure.",
+    "longSummary": "Three years into software engineering, working across full-stack web development and applied AI: retrieval-augmented generation (RAG), fine-tuning large language models, and agentic systems. Outside of work I rebuild heavy engineering desktop software — CAD, CAE, CAM and FEA tools — as modern web and standalone apps. I'm working toward a software architect role, so I care as much about system boundaries and deployment as I do about the model.",
+    "yearsExperience": 3,
+    "availability": "Open to AI engineer roles",
+    "email": "hello@example.com",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/CarlGubz" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/your-handle" }
+    ]
+  },
+  "capabilities": [
+    {
+      "id": "ai",
+      "title": "Applied AI",
+      "body": "RAG pipelines with chunking, embeddings and evaluation; fine-tuning LLMs for domain tasks; agentic systems that call tools and recover from failure.",
+      "items": ["RAG", "LLM fine-tuning", "Agentic workflows", "Prompt & eval design", "Azure AI services"]
+    },
+    {
+      "id": "fullstack",
+      "title": "Full-stack product work",
+      "body": "Typed APIs in FastAPI, React and Next.js front ends built from reusable components, and PostgreSQL schemas that survive the second version.",
+      "items": ["Python", "FastAPI", "TypeScript", "React / Next.js", "PostgreSQL", "ASP.NET Core"]
+    },
+    {
+      "id": "systems",
+      "title": "Engineering software & delivery",
+      "body": "Porting native CAD/CAE/FEA tools to the browser, splitting heavy compute onto servers, and shipping it with containers and CI/CD.",
+      "items": ["VTK.js / 3D viewports", "Docker Compose", "Jenkins CI/CD", "Azure", "Oracle Cloud", "Self-hosted homelab"]
+    }
+  ],
+  "certifications": [
+    { "name": "Microsoft Azure AI Fundamentals (AI-901)", "status": "Preparing" }
+  ],
+  "projects": [
+    {
+      "slug": "gearhead-one",
+      "title": "Gearhead One",
+      "tagline": "One app for CAD, CAE and CAM, with file conversion between all three.",
+      "description": "Three open-source engineering tools re-forked into one product: Gearhead One (from SolidCraft, CAD), Gearhead One CAE (from FieldCraft) and Gearhead CAM (from MitCad). The merged app reads each tool's files and converts models CAD ↔ CAE ↔ CAM, keeps every original feature, and ships with one consistent visual language as both a web app and a standalone desktop app.",
+      "highlights": [
+        "Converts models between CAD, CAE and CAM formats",
+        "Web and standalone desktop builds from one codebase",
+        "Unified colour system across three formerly separate tools",
+        "No upstream features removed during the merge"
+      ],
+      "stack": ["CAD", "CAE", "CAM", "Web app", "Desktop app"],
+      "domains": ["Engineering software", "Web"],
+      "status": "In progress",
+      "featured": true,
+      "repo": "https://github.com/CarlGubz/gearhead-one-unity",
+      "demo": null,
+      "year": 2026
+    },
+    {
+      "slug": "prepomax-web",
+      "title": "PrePoMax for the web",
+      "tagline": "A finite-element pre/post-processor that runs in the browser.",
+      "description": "A rebuild of PrePoMax, the open-source pre/post-processor for the CalculiX FEA solver, as a web application. Heavy native machinery — the CalculiX solver, OpenCASCADE geometry and Netgen/Gmsh meshing — stays on the server behind a FastAPI layer, while the browser runs a React + TypeScript single-page app with a VTK.js viewport. Deployed on Oracle Cloud's Always Free tier and also packaged as a desktop FEA app.",
+      "highlights": [
+        "Client–server split: solver and meshing server-side, viewport in the browser",
+        "VTK.js rendering of meshes and results",
+        "PostgreSQL for projects and job history",
+        "Runs on Oracle Cloud Always Free"
+      ],
+      "stack": ["Python", "FastAPI", "React", "TypeScript", "VTK.js", "PostgreSQL", "CalculiX"],
+      "domains": ["Engineering software", "Web"],
+      "status": "In progress",
+      "featured": true,
+      "repo": null,
+      "demo": null,
+      "year": 2026
+    },
+    {
+      "slug": "hangtag-sku-extractor",
+      "title": "Hangtag SKU extractor",
+      "tagline": "Upload a hangtag PDF, get the SKU, check it against reference data.",
+      "description": "A web app for retail operations. Users upload hangtag PDFs; the backend OCRs the alphanumeric code under the barcode and extracts only the SKU segment (for example 040L2600 from U-1205-AGN-0-040L2600-SWD026-0001364). Extracted SKUs are stored and compared against other data sources to flag mismatches.",
+      "highlights": [
+        "OCR targeted at one segment of a long product code",
+        "Cross-checks extracted SKUs against reference CSVs",
+        "CSV storage today, PostgreSQL migration planned"
+      ],
+      "stack": ["Python", "FastAPI", "TypeScript", "OCR", "CSV → PostgreSQL"],
+      "domains": ["AI / ML", "Web"],
+      "status": "Shipped",
+      "featured": false,
+      "repo": null,
+      "demo": null,
+      "year": 2026
+    },
+    {
+      "slug": "sync",
+      "title": "Sync",
+      "tagline": "Find the time your friends are actually free.",
+      "description": "A planning and availability app for friend groups. It started as an HTML prototype and was ported to a TypeScript front end built from reusable components; a FastAPI backend for accounts, groups and availability is next.",
+      "highlights": [
+        "Prototype → typed, component-based front end",
+        "FastAPI backend in design"
+      ],
+      "stack": ["React", "TypeScript", "FastAPI"],
+      "domains": ["Web"],
+      "status": "In progress",
+      "featured": false,
+      "repo": null,
+      "demo": null,
+      "year": 2026
+    },
+    {
+      "slug": "homelab-tracker",
+      "title": "Homelab tracker",
+      "tagline": "A self-hosted full-stack app for learning .NET end to end.",
+      "description": "A learning project built to understand the .NET stack properly: an ASP.NET Core (.NET 10) minimal API with EF Core over PostgreSQL, a React + TypeScript front end, and Docker Compose to run it all on my own homelab.",
+      "highlights": [
+        ".NET 10 minimal API with EF Core migrations",
+        "React + TypeScript client",
+        "Docker Compose deployment on a home server"
+      ],
+      "stack": ["C#", "ASP.NET Core", "EF Core", "PostgreSQL", "React", "Docker"],
+      "domains": ["Web", "DevOps"],
+      "status": "Shipped",
+      "featured": false,
+      "repo": null,
+      "demo": null,
+      "year": 2026
+    },
+    {
+      "slug": "jenkins-pipelines",
+      "title": "CI/CD pipelines with Jenkins",
+      "tagline": "Build, test and deploy automation for my own projects.",
+      "description": "Hands-on CI/CD practice: Jenkins pipelines that build, test and deploy the projects on this page to the homelab, with the goal of making every merge deployable.",
+      "highlights": [
+        "Declarative Jenkins pipelines",
+        "Automated test gates before deploy"
+      ],
+      "stack": ["Jenkins", "Docker", "Git"],
+      "domains": ["DevOps"],
+      "status": "Learning",
+      "featured": false,
+      "repo": null,
+      "demo": null,
+      "year": 2026
+    },
+    {
+      "slug": "portfolio",
+      "title": "This portfolio",
+      "tagline": "A Next.js site with a FastAPI retrieval endpoint you can question.",
+      "description": "The site you're reading. Next.js renders the pages; a FastAPI service on Vercel serverless functions exposes the portfolio as an API, handles the contact form, and answers questions with a small retrieval pipeline that can hand off to an LLM when a key is configured.",
+      "highlights": [
+        "BM25 retrieval over portfolio content, no vector DB needed",
+        "Optional OpenAI / Azure OpenAI generation grounded in sources",
+        "Static fallback for GitHub Pages"
+      ],
+      "stack": ["Next.js", "TypeScript", "Python", "FastAPI", "Vercel"],
+      "domains": ["AI / ML", "Web"],
+      "status": "Shipped",
+      "featured": false,
+      "repo": "https://github.com/CarlGubz/portfolio",
+      "demo": null,
+      "year": 2026
+    }
+  ]
+}
